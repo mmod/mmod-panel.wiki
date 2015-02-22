@@ -6,7 +6,8 @@ Licensed under Apache v2.0, mmod-panel upgrades the Topbar in Gnome3, creating a
 
 Activity | Documentation
 ------|-----
-Translation | [Installing nodamysql on Linux](http://github.com/mmod/nodamysql/wiki/Installing-nodamysql-on-Linux)
+Documentation | [Contributing to documentation](http://github.com/mmod/mmod-panel/wiki/Contributing-to-documentation)
+Translation | [Contributing locale support](http://github.com/mmod/mmod-panel/wiki/Contributing-locale-support)
 Development | [Contributing code](http://github.com/mmod/mmod-panel/wiki/Contributing-code)
 Donations |  [Help support mmod-panel financially](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=UH4NA4WM26P3W)
 
