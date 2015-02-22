@@ -2,6 +2,15 @@
 
 Licensed under Apache v2.0, mmod-panel upgrades the Topbar in Gnome3, creating a customizable panel and providing options for fine-tuning your Desktop Experience.
 
+
+## Documentation
+
+Option | Documentation
+------|-----
+Update me | [Replace me](http://github.com/mmod/mmod-panel/wiki/Home)
+Troubleshooting | [How to troubleshoot and provide feedback for mmod-panel](http://github.com/mmod/mmod-panel/wiki/How-to-troubleshoot-and-provide-feedback-for-mmod-panel)
+
+
 ## Contributing
 
 Activity | Documentation
