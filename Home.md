@@ -8,7 +8,7 @@ Licensed under Apache v2.0, mmod-panel upgrades the Topbar in Gnome3, creating a
 Option | Documentation
 ------|-----
 Update me | [Replace me](http://github.com/mmod/mmod-panel/wiki/Home)
-Troubleshooting | [How to troubleshoot and provide feedback for mmod-panel](http://github.com/mmod/mmod-panel/wiki/How-to-troubleshoot-and-provide-feedback-for-mmod-panel)
+Troubleshooting | [Troubleshoot mmod-panel](http://github.com/mmod/mmod-panel/wiki/Troubleshoot-mmod-panel)
 
 
 ## Contributing
