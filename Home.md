@@ -9,5 +9,5 @@ Activity | Documentation
 Documentation | [Contributing to documentation](http://github.com/mmod/mmod-panel/wiki/Contributing-to-documentation)
 Translation | [Contributing locale support](http://github.com/mmod/mmod-panel/wiki/Contributing-locale-support)
 Development | [Contributing code](http://github.com/mmod/mmod-panel/wiki/Contributing-code)
-Donations |  [Help support mmod-panel financially](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=UH4NA4WM26P3W)
+Donations |  <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=UH4NA4WM26P3W" target="_blank">Help support mmod-panel financially</a>
 
